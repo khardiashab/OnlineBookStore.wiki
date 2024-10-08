@@ -44,11 +44,12 @@ This project is an online bookstore application designed to allow users to brows
   
 - **Databases:**
     - **MongoDB** for managing non-relational data, especially for the user cart and wishlist.
-    - **MySQL** for managing structured data, particularly for storing user and book information.
+    - **MySQL** is used to manage structured data, particularly for storing user and book information.
 
 ---
 
 ### Entity Definitions
+![erddiragram](https://github.com/user-attachments/assets/ff01ad1e-0f0e-4a7a-ba23-c605cd37e740)
 
 #### 1. **User Entity**
    ```typescript
