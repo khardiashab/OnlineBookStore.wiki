@@ -9,6 +9,7 @@ This project is an online bookstore application designed to allow users to brows
 ---
 
 ### Key Features
+![OnlineBookStoreMindMap](https://github.com/user-attachments/assets/50ab5f6e-821e-45b6-9b6b-da3ba20ca1be)
 
 1. **Authentication:**
     - Users will have the ability to:
