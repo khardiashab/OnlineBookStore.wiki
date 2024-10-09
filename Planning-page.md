@@ -54,11 +54,12 @@ This project is an online bookstore application designed to allow users to brows
 #### 1. **User Entity**
    ```typescript
    User {
-      id: string,          // Unique identifier for the user
+      id: int,          // Unique identifier for the user
       name: string,        // Full name of the user
       email: string,       // Email address for login and communication
-      cart: Cart[],        // Array of cart items the user has
-      wishlist: Wishlist[] // Array of wishlist items for the user
+      provider : string,
+      oauthId : string,
+      picture : string
    }
    ```
 
@@ -69,6 +70,7 @@ This project is an online bookstore application designed to allow users to brows
       name: string,        // Name of the book
       author: string,      // Author of the book
       price: number,       // Price of the book
+      stock : int,         // Stock of the book
       description: string, // Short description or summary of the book
       image: string,       // URL or path to the book's cover image
       category: string     // Category or genre of the book (e.g., fiction, non-fiction)
@@ -78,7 +80,7 @@ This project is an online bookstore application designed to allow users to brows
 #### 3. **Cart Entity**
    ```typescript
    Cart {
-      id: string,            // Unique identifier for the cart
+      userId : int,           // Unique identifier for the cart
       totalPrice: number,     // Total price of all items in the cart
       discount: number,       // Any applied discount (e.g., promotional codes)
       totalItems: number,     // Number of total items in the cart
@@ -86,7 +88,7 @@ This project is an online bookstore application designed to allow users to brows
    }
 
    CartItem {
-      id: string,            // Unique identifier for the cart item
+      id: int,            // Unique identifier for the cart item
       quantity: number,       // Quantity of the book in the cart
       book: Book              // Reference to the book object
    }
@@ -95,8 +97,8 @@ This project is an online bookstore application designed to allow users to brows
 #### 4. **Wishlist Entity**
    ```typescript
    Wishlist {
-      id: string,         // Unique identifier for the wishlist entry
-      book: Book          // Reference to the book object
+      userId: int,         // Unique identifier for the wishlist entry
+      bookList: Book[]          // Reference to the book object
    }
    ```
 
